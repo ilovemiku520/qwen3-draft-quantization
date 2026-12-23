@@ -1,0 +1,30 @@
+# Local benchmark inputs and output
+/data/
+/recalculated/
+/results/
+/diagnostics.csv
+result*.json
+/weights/Weights.lean
+*.log
+
+# Local environments and credentials
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+
+# Checkpoints and coursework submissions
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ppt*
+*.pdf
+*.zip
+*.doc*
+*.xlsx
