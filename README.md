@@ -93,3 +93,7 @@ After running the regression, inspect the generated checks with commands such as
 - [Leviathan, Kalman and Matias, Fast Inference from Transformers via Speculative Decoding, ICML 2023](https://proceedings.mlr.press/v202/leviathan23a.html)
 - [PyTorch CUDA timing and asynchronous execution](https://docs.pytorch.org/docs/2.8/notes/cuda.html#asynchronous-execution)
 - [Kitagawa, Components of a Difference Between Two Rates, 1955](https://doi.org/10.1080/01621459.1955.10501299)
+
+## License
+
+Original contributions are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Qwen models, third-party metadata and dependencies retain their own terms.
